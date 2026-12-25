@@ -12,8 +12,16 @@
     "@fontsource-variable/geist": "^5.1.1",
     "@fontsource-variable/geist-mono": "^5.1.1",
     "@tailwindcss/vite": "^4.1.5",
-    "astro": "^5.7.10",
+    "astro": "7.5.3",
     "tailwindcss": "^4.1.5",
     "typescript": "^5.8.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "svgo>css-select": "7.0.0",
+      "svgo>css-what": "8.1.0",
+      "css-select>css-what": "8.1.0",
+      "css-select>domutils": "4.1.2"
+    }
   }
 }
