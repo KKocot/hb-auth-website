@@ -369,7 +369,7 @@ const terminalLines = [
         const chars = line.text.split('');
         let lineSpan: HTMLSpanElement | null = null;
 
-        chars.forEach((char, charIndex) => {
+        chars.forEach((_, charIndex) => {
           timeoutIds.push(setTimeout(() => {
             if (!terminalEl?.isConnected) return;
 
